@@ -1,10 +1,17 @@
 # SmartShare.py
 
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
+![Termux](https://img.shields.io/badge/Termux-Android-000000?logo=android&logoColor=white)
+![Dependencies](https://img.shields.io/badge/dependencies-none-4caf50)
+![License](https://img.shields.io/badge/license-MIT-blue)
+
 Лёгкий файловый сервер для **Termux/Android** на чистой стандартной библиотеке Python.
 Раздаёт выбранные папки по Wi-Fi — открывается в браузере с любого устройства в той же сети.
 Без внешних зависимостей (опционально `qrcode` для QR-кодов в терминале).
 
-
+| Termux | Интерфейс | Поиск |
+|---------|-------|-------------|
+| ![Скриншот Termux](img/Screenshot_2026-12-28-17-51-59-173_com.termux.webp) | ![Скриншот интерфейса](img/Screenshot_2026-12-28-19-21-42-315_com.android.chrome.webp) | ![Скриншот поиска](img/Screenshot_2026-12-28-19-23-29-027_com.android.chrome.webp)
 
 ## Возможности
 
